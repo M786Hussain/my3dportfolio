@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/my3dportfolio/static/css/main.e1ae90cf.css",
+    "main.js": "/my3dportfolio/static/js/main.188a526d.js",
+    "static/media/HeroImage.jpg": "/my3dportfolio/static/media/HeroImage.825934e409eec67b08e6.jpg",
+    "index.html": "/my3dportfolio/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.e1ae90cf.css",
+    "static/js/main.188a526d.js"
+  ]
+}
